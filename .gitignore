@@ -1,0 +1,10 @@
+node_modules/
+.env
+.env.*
+!.env.example
+*.log
+.DS_Store
+
+# Seed scripts are content fixtures, not secrets — they read credentials from
+# env (config/seedAdmin.js takes username/password via argv). Keeping them
+# tracked means a fresh checkout can reproduce the content baseline.
