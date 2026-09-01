@@ -17,6 +17,7 @@ import contactRoutes from './contactRoutes.js';
 import inquiryRoutes from './inquiryRoutes.js';
 import callBookingRoutes from './callBookingRoutes.js';
 import statsRoutes from './statsRoutes.js';
+import settingsRoutes from './settingsRoutes.js';
 
 // -----------------------------------------------------------------------------
 // Admin API aggregator, mounted at /api/admin in server.js.
@@ -66,5 +67,6 @@ router.use('/contact', contactRoutes);
 router.use('/inquiries', inquiryRoutes);
 router.use('/bookings', callBookingRoutes);
 router.use('/stats', statsRoutes);
+router.use('/settings', settingsRoutes);
 
 export default router;

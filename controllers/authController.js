@@ -18,8 +18,6 @@ const signToken = (admin) =>
     audience: JWT_AUDIENCE,
   });
 
-export { JWT_ISSUER, JWT_AUDIENCE };
-
 // Builds the HttpOnly cookie options.
 const cookieOptions = () => {
   const days = Number(process.env.COOKIE_EXPIRES_DAYS || 7);
@@ -30,6 +28,8 @@ const cookieOptions = () => {
     maxAge: days * 24 * 60 * 60 * 1000,
   };
 };
+
+export { JWT_ISSUER, JWT_AUDIENCE, signToken, cookieOptions };
 
 /**
  * POST /api/auth/login
